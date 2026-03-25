@@ -1,0 +1,5 @@
+apps/**/dist
+apps/**/coverage
+apps/**/data
+apps/**/node_modules
+node_modules
